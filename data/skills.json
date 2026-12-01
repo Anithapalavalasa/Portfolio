@@ -1,0 +1,130 @@
+[
+  {
+    "id": "1",
+    "name": "Java",
+    "category": "Programming",
+    "level": "Advanced",
+    "description": "Core Java, OOP, Collections, Multithreading, Spring basics",
+    "icon": "java"
+  },
+  {
+    "id": "2",
+    "name": "Python",
+    "category": "Programming",
+    "level": "Advanced",
+    "description": "Data structures, Scripting, AI/ML libraries, Automation",
+    "icon": "python"
+  },
+  {
+    "id": "3",
+    "name": "JavaScript",
+    "category": "Programming",
+    "level": "Advanced",
+    "description": "ES6+, Async/Await, DOM manipulation, Web APIs",
+    "icon": "javascript"
+  },
+  {
+    "id": "4",
+    "name": "React.js",
+    "category": "Frontend",
+    "level": "Advanced",
+    "description": "Component architecture, Hooks, State management, SPA routing",
+    "icon": "react"
+  },
+  {
+    "id": "5",
+    "name": "HTML",
+    "category": "Frontend",
+    "level": "Expert",
+    "description": "HTML5 semantic markup, Accessible structures, SEO fundamentals",
+    "icon": "html"
+  },
+  {
+    "id": "6",
+    "name": "CSS",
+    "category": "Frontend",
+    "level": "Advanced",
+    "description": "CSS3, Responsive layout, Flexbox, CSS Grid, 3D Transforms",
+    "icon": "css"
+  },
+  {
+    "id": "7",
+    "name": "Node.js",
+    "category": "Backend",
+    "level": "Intermediate",
+    "description": "Runtime, Event-driven architecture, Express.js microservices",
+    "icon": "nodejs"
+  },
+  {
+    "id": "8",
+    "name": "REST APIs",
+    "category": "Backend",
+    "level": "Advanced",
+    "description": "Endpoint design, JSON payloads, HTTP methods, Auth integration",
+    "icon": "api"
+  },
+  {
+    "id": "9",
+    "name": "Java Backend Technologies",
+    "category": "Backend",
+    "level": "Intermediate",
+    "description": "Spring framework, Servlets, JDBC, MVC architecture",
+    "icon": "server"
+  },
+  {
+    "id": "10",
+    "name": "MySQL",
+    "category": "Database",
+    "level": "Advanced",
+    "description": "Relational schema design, Complex queries, Indexing, Triggers",
+    "icon": "mysql"
+  },
+  {
+    "id": "11",
+    "name": "PostgreSQL",
+    "category": "Database",
+    "level": "Intermediate",
+    "description": "Advanced SQL, Relational joins, Transactions, Data integrity",
+    "icon": "postgresql"
+  },
+  {
+    "id": "12",
+    "name": "Data Structures & Algorithms",
+    "category": "Other",
+    "level": "Advanced",
+    "description": "Problem-solving, Arrays, Linked Lists, Trees, Graphs, DP",
+    "icon": "brain"
+  },
+  {
+    "id": "13",
+    "name": "Git & GitHub",
+    "category": "Other",
+    "level": "Advanced",
+    "description": "Version control, Branching workflows, PRs, Open source",
+    "icon": "git"
+  },
+  {
+    "id": "14",
+    "name": "AI / ML",
+    "category": "Other",
+    "level": "Intermediate",
+    "description": "Model training pipelines, Computer vision, Classification",
+    "icon": "ai"
+  },
+  {
+    "id": "15",
+    "name": "Large Language Models",
+    "category": "Other",
+    "level": "Intermediate",
+    "description": "LLM APIs, Prompting workflows, Context management",
+    "icon": "llm"
+  },
+  {
+    "id": "16",
+    "name": "Prompt Engineering",
+    "category": "Other",
+    "level": "Advanced",
+    "description": "Structured prompt design, Few-shot prompting, Evaluation",
+    "icon": "sparkles"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "edu1",
+    "degree": "B.Tech in Information Technology",
+    "institution": "JNTU-GV Vizianagaram",
+    "location": "Vizianagaram, Andhra Pradesh",
+    "startDate": "2024",
+    "endDate": "2027",
+    "description": "Final-year B.Tech Information Technology student focusing on Java Full Stack Development, Data Structures & Algorithms, Distributed Systems, and AI/ML. Maintaining an outstanding academic record.",
+    "gpa": "8.84 CGPA"
+  },
+  {
+    "id": "edu2",
+    "degree": "Diploma in Computer Science",
+    "institution": "Government Polytechnic for Women, Srikakulam",
+    "location": "Srikakulam, Andhra Pradesh",
+    "startDate": "2021",
+    "endDate": "2024",
+    "description": "Graduated with distinction (92.45%), establishing a strong core in programming, mathematics, databases, and software design.",
+    "gpa": "92.45%"
+  }
+]

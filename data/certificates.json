@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cert1",
+    "title": "Software Development Engineering",
+    "organization": "HackerRank",
+    "issueDate": "Verified Credential",
+    "credentialId": "9f188e942f3d",
+    "verificationLink": "https://www.hackerrank.com/certificates/9f188e942f3d",
+    "category": "Software Engineering",
+    "image": "/profile-card.jpg"
+  },
+  {
+    "id": "cert2",
+    "title": "JavaScript (Intermediate / Advanced)",
+    "organization": "HackerRank",
+    "issueDate": "Verified Credential",
+    "credentialId": "1a1a9d8e70ef",
+    "verificationLink": "https://www.hackerrank.com/certificates/1a1a9d8e70ef",
+    "category": "Frontend",
+    "image": "/profile-card.jpg"
+  },
+  {
+    "id": "cert3",
+    "title": "SQL (Advanced)",
+    "organization": "HackerRank",
+    "issueDate": "Verified Credential",
+    "credentialId": "7e1023fd6acb",
+    "verificationLink": "https://www.hackerrank.com/certificates/7e1023fd6acb",
+    "category": "Database",
+    "image": "/profile-card.jpg"
+  }
+]

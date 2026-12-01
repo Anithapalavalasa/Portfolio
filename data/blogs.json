@@ -1,0 +1,38 @@
+[
+  {
+    "id": "blog1",
+    "slug": "optimizing-sql-queries-full-stack-java",
+    "title": "Mastering SQL Optimization in Java Full-Stack Applications",
+    "excerpt": "Key strategies for query indexing, execution plan analysis, and connection pooling to build high-performance relational backend systems.",
+    "content": "# Mastering SQL Optimization in Java Full-Stack Applications\n\nEfficient database interaction is critical for enterprise web applications. Here are key patterns I use when designing Java backend services:\n\n## 1. Indexing Strategy\nIndexing foreign keys, search filters, and composite query constraints prevents full table scans.\n\n## 2. Preventing N+1 Query Problems\nIn Hibernate and Spring Data JPA, join fetching and batch processing prevent redundant roundtrips.\n\n## 3. Connection Pooling\nHikariCP provides lightning-fast connection allocation with minimal latency.\n",
+    "coverImage": "/profile-card.jpg",
+    "tags": [
+      "Java",
+      "SQL",
+      "MySQL",
+      "Backend"
+    ],
+    "published": true,
+    "date": "2026-04-10",
+    "views": 180,
+    "likes": 42
+  },
+  {
+    "id": "blog2",
+    "slug": "liveness-detection-face-recognition-systems",
+    "title": "Implementing Anti-Spoofing Liveness Detection in Face Recognition",
+    "excerpt": "Techniques for defeating static image presentation attacks using micro-expression analysis and blink detection.",
+    "content": "# Implementing Anti-Spoofing Liveness Detection in Face Recognition\n\nWhen building attendance systems with biometric authentication, preventing spoof attacks using photos or phone screens is mandatory.\n\n## Liveness Indicators\n- Eye aspect ratio (EAR) analysis for natural blink tracking\n- Head pose estimation and motion parallax\n- Deep learning texture analysis to detect screen reflections and print moiré patterns\n",
+    "coverImage": "/profile-card.jpg",
+    "tags": [
+      "AI/ML",
+      "Computer Vision",
+      "Django",
+      "Security"
+    ],
+    "published": true,
+    "date": "2026-05-18",
+    "views": 215,
+    "likes": 58
+  }
+]

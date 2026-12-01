@@ -1,0 +1,57 @@
+{
+  "name": "Anitha Palavalasa",
+  "role": "Java Full Stack Developer | Software Engineer",
+  "roles": [
+    "Java Full Stack Developer",
+    "Software Engineer",
+    "AI / ML Enthusiast",
+    "Problem Solver"
+  ],
+  "email": "palavalasaanitha1@gmail.com",
+  "phone": "+91 8919728304",
+  "location": "Vizianagaram, Andhra Pradesh, India",
+  "bio": "Final-year Information Technology student at JNTU-GV Vizianagaram with hands-on experience in full-stack development, backend systems, and AI-based applications. Skilled in Java, Python, JavaScript, React, Node.js, SQL, and problem solving. Interested in building scalable software solutions and continuously improving technical skills.",
+  "resumeUrl": "/resume.pdf",
+  "avatarUrl": "/profile.jpg",
+  "githubUrl": "https://github.com/Anithapalavalasa",
+  "linkedinUrl": "https://www.linkedin.com/in/anitha-palavalasa",
+  "leetcodeUrl": "https://leetcode.com/u/Anithapalavalasa/",
+  "leetcodeSolved": "250+",
+  "hackerrankUrl": "https://www.hackerrank.com/certificates/9f188e942f3d",
+  "aboutMe": {
+    "institution": "JNTU-GV Vizianagaram",
+    "degree": "B.Tech in Information Technology (Final Year)",
+    "cgpa": "8.84 CGPA",
+    "mission": "I build scalable web applications, solve challenging problems, and explore intelligent AI-powered solutions.",
+    "vision": "To innovate at the intersection of robust enterprise software engineering and intelligent machine learning systems.",
+    "values": [
+      "Problem Solving Mindset",
+      "Continuous Learning",
+      "Clean Modular Code",
+      "Adaptability & Teamwork"
+    ]
+  },
+  "theme": {
+    "accentColor": "#38BDF8",
+    "secondaryAccent": "#0284C7",
+    "primaryBg": "#FFFFFF",
+    "secondaryBg": "#F0F9FF",
+    "textColor": "#0F172A",
+    "themeMode": "light",
+    "fontFamily": "Inter",
+    "sectionsVisibility": {
+      "hero": true,
+      "about": true,
+      "skills": true,
+      "experience": true,
+      "projects": true,
+      "achievements": true,
+      "certificates": true,
+      "leetcode": true,
+      "blogs": true,
+      "contact": true,
+      "chatbot": true
+    }
+  },
+  "adminHash": "ba786e7d66a166efbb9bb93067d6b07c:cab267ca6b5c7799708fe1bfd2dfc26cb30a0df9ec7c7aed867ca1ac5b186f99bbc3ac556e69b20e3ebf345aaf8f920fc83d80c7328eddb54a3287f4fd4c6e26"
+}

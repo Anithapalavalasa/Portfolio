@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ach1",
+    "title": "LeetCode 250+ Problems Solved",
+    "description": "Mastered 250+ data structures and algorithms problems across arrays, trees, dynamic programming, and SQL. Awarded SQL 50, Intro to Pandas, and 100 Days badges.",
+    "date": "2024 – Present",
+    "category": "Coding & Algorithms",
+    "link": "https://leetcode.com/u/Anithapalavalasa/"
+  },
+  {
+    "id": "ach2",
+    "title": "Amaravati Quantum Valley Hackathon (State Level)",
+    "description": "Selected participant in the prestigous Amaravati Quantum Valley Hackathon 2025. Worked on Quantum Key Distribution (QKD) protocols for secure data communication.",
+    "date": "2025",
+    "category": "Hackathon",
+    "link": ""
+  },
+  {
+    "id": "ach3",
+    "title": "Community Service Project Coordinator",
+    "description": "Authored and coordinated a comprehensive Community Service Project (CSP) at JNTU-GV Vizianagaram, achieving highest grade marks and faculty commendation.",
+    "date": "2025",
+    "category": "Leadership",
+    "link": ""
+  }
+]

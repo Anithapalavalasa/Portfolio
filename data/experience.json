@@ -1,0 +1,32 @@
+[
+  {
+    "id": "exp1",
+    "role": "Node.js & AI/ML Intern",
+    "organization": "UpToSkills",
+    "location": "Remote",
+    "startDate": "2026",
+    "endDate": "Present",
+    "description": "Developed backend services using Node.js and Express, integrated REST APIs, and worked on AI/ML applications involving data processing and model integration.",
+    "type": "Internship"
+  },
+  {
+    "id": "exp2",
+    "role": "AI & Prompt Engineering Intern",
+    "organization": "Vault of Codes",
+    "location": "Remote",
+    "startDate": "2025",
+    "endDate": "2025",
+    "description": "Designed prompts and automated workflows for AI-based applications. Engineered context management and evaluation pipelines for production LLM systems.",
+    "type": "Internship"
+  },
+  {
+    "id": "exp3",
+    "role": "Java Full Stack Intern",
+    "organization": "HMI Solutions",
+    "location": "Vizag, India",
+    "startDate": "2024",
+    "endDate": "2024",
+    "description": "Developed full-stack applications using Java, Spring, MySQL, and frontend technologies. Built robust database queries, REST services, and responsive UI components.",
+    "type": "Internship"
+  }
+]
